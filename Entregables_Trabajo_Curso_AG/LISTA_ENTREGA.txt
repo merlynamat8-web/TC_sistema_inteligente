@@ -1,0 +1,12 @@
+LISTA DE COMPROBACIÓN ANTES DE ENTREGAR
+
+[ ] algoritmo_genetico.py
+[ ] requirements.txt
+[ ] README.md
+[ ] resultados_comparacion.csv (generado tras ejecución completa)
+[ ] evolucion_ag.png (generado tras ejecución completa)
+[ ] mejores_caracteristicas.txt (generado tras ejecución completa)
+[ ] resumen_ejecucion.txt (generado tras ejecución completa)
+[ ] Informe PDF actualizado con el enlace del repositorio
+[ ] Presentación PPTX
+[ ] Enlace al repositorio GitHub

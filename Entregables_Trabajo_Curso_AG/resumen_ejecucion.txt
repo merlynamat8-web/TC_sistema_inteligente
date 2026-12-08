@@ -1,0 +1,11 @@
+TRABAJO DE CURSO - MÓDULO 3
+Algoritmo Genético para selección de características
+Autora: Merlyn Amat Fleitas | Grupo 401 | Facultad FTE
+
+F1-CV del modelo base: 0.9740
+F1 de prueba del modelo base: 0.9832
+Tiempo total: 94.42 segundos
+Características del mejor AG: 14
+Archivos generados: resultados_comparacion.csv, mejores_caracteristicas.txt, evolucion_ag.png
+
+Nota: los valores pueden variar ligeramente según las versiones de las bibliotecas.

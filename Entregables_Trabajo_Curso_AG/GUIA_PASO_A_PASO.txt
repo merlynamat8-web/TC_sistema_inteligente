@@ -1,0 +1,28 @@
+GUÍA RÁPIDA DE ENTREGA
+
+1. Descarga y descomprime Entregables_Trabajo_Curso_AG.zip.
+2. Abre la carpeta descomprimida en Visual Studio Code.
+3. Abre Terminal > New Terminal.
+4. Escribe: python -m pip install -r requirements.txt
+5. Cuando termine la instalación, escribe: python algoritmo_genetico.py
+6. Espera a que termine la ejecución completa.
+7. Comprueba que aparecieron estos archivos:
+   - resultados_comparacion.csv
+   - evolucion_ag.png
+   - mejores_caracteristicas.txt
+   - resumen_ejecucion.txt
+8. Abre resultados_comparacion.csv para revisar la tabla.
+9. Sube la carpeta a GitHub (o crea un repositorio y carga sus archivos).
+10. Copia el enlace del repositorio y sustituye en la portada del informe el texto:
+    [insertar enlace al repositorio Git]
+11. Entrega el informe PDF, la presentación PPTX y el enlace/repositorio con el código y los resultados.
+
+QUÉ EXPLICAR EN LA EXPOSICIÓN
+- El cromosoma tiene 30 bits: 1 incluye una característica y 0 la descarta.
+- La aptitud combina F1 de validación cruzada y una penalización por usar muchas variables.
+- El algoritmo evoluciona la población con selección, cruce, mutación y elitismo.
+- Se compara con el modelo base y con búsqueda aleatoria.
+- La conclusión del informe es que el AG reduce variables y mejora la validación cruzada, pero no supera el F1 del modelo base en prueba.
+
+NOTA IMPORTANTE
+El informe ya contiene resultados concretos (página 3). Los resultados de una nueva ejecución pueden variar. Usa en la entrega los resultados producidos por el código y, si difieren de la tabla del informe, actualiza la tabla y la gráfica del informe para que todo coincida.

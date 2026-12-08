@@ -1,0 +1,18 @@
+Mejor subconjunto encontrado por el Algoritmo Genético
+
+- mean texture
+- mean perimeter
+- mean concavity
+- mean symmetry
+- texture error
+- perimeter error
+- area error
+- smoothness error
+- compactness error
+- concave points error
+- worst texture
+- worst perimeter
+- worst area
+- worst concavity
+
+Total de características: 14
